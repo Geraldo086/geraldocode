@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101018">
+<title>My Social Links</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;padding:32px 16px;font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#f8f8ff;
+    background:radial-gradient(circle at 50% 0,#34215a 0,transparent 38%),#101018;display:flex;justify-content:center}
+  .page{width:100%;max-width:440px}
+  .profile{text-align:center;padding:18px 10px 25px}
+  .avatar{width:88px;height:88px;border-radius:28px;margin:0 auto 15px;display:grid;place-items:center;
+    font-size:34px;font-weight:900;color:#15121e;background:linear-gradient(135deg,#c4b5fd,#67e8f9);
+    box-shadow:0 10px 35px #8b5cf633}
+  h1{font-size:25px;margin:0 0 7px;letter-spacing:-.5px}
+  .bio{font-size:14px;color:#b9b8ca;margin:0;line-height:1.6}
+  .links{display:grid;gap:13px}
+  .link{display:flex;align-items:center;gap:14px;padding:15px 17px;border:1px solid #ffffff18;
+    border-radius:17px;background:#ffffff08;color:white;text-decoration:none;transition:.2s}
+  .link:hover{transform:translateY(-3px);border-color:#b8a2ff80;background:#ffffff10}
+  .icon{width:44px;height:44px;display:grid;place-items:center;border-radius:13px;background:#ffffff12;font-size:21px;flex-shrink:0}
+  .label{font-weight:750;font-size:15px}
+  .sub{display:block;font-size:12px;color:#aaa9bc;margin-top:3px;font-weight:400}
+  .arrow{margin-left:auto;color:#aaa9bc;font-size:19px}
+  .note{text-align:center;color:#77778d;font-size:12px;margin:24px 0 8px}
+  .footer{text-align:center;color:#77778d;font-size:11px;margin-top:24px}
+</style>
+</head>
+<body>
+<main class="page">
+  <section class="profile">
+    <div class="avatar">S</div>
+    <h1>Nama Store / Nama Kamu</h1>
+    <p class="bio">🌈Welcome to my page ✨<br>Follow dan hubungi aku lewat link di bawah!</p>
+  </section>
+
+  <section class="links">
+    <a class="link" href="https://www.tiktok.com/@geraldoenv" target="_blank" rel="noopener">
+      <span class="icon">♪</span><span><span class="label">TikTok</span><span class="sub">@geraldoenv</span></span><span class="arrow">↗</span>
+    </a>
+    <a class="link" href="https://wa.me/6285750245836" target="_blank" rel="noopener">
+      <span class="icon">☏</span><span><span class="label">WhatsApp</span><span class="sub">Chat langsung ke aku</span></span><span class="arrow">↗</span>
+    </a>
+    <a class="link" href="https://t.me/GeraldoOfficialku" target="_blank" rel="noopener">
+      <span class="icon">➤</span><span><span class="label">Telegram</span><span class="sub">@GeraldoOfficialku</span></span><span class="arrow">↗</span>
+    </a>
+    <a class="link" href="https://whatsapp.com/channel/0029VbE5mJ19xVJoFLcObh0a" target="_blank" rel="noopener">
+      <span class="icon">◉</span><span><span class="label">Saluran WhatsApp Geraldo</span><span class="sub">Gabung channel & lihat update</span></span><span class="arrow">↗</span>
+    </a>
+  </section>
+
+  <p class="note">☘︎ Makasih sudah mampir dan support!</p>
+  <div class="footer">© <span id="year"></span> · All links in one place</div>
+</main>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
